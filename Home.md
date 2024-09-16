@@ -2,8 +2,6 @@
 
 We are going to assign prime identity as a ***standard model*** that attempts to stimulate a quantum field model called ***[eQuantum](https://github.com/eq19)*** for _[the four (4) known fundamental forces](https://en.wikipedia.org/wiki/Fundamental_interaction)_.
 
-{% include list.liquid all=true %}
-
 This presentation was inspired by [theoretical works](https://github.com/eq19/maps/files/13468466/OU1938-Y1.1.pdf) from _[Hideki Yukawa](https://en.wikipedia.org/wiki/Hideki_Yukawa)_ who in 1935 had predicted the existence of _[mesons as the carrier particles](https://en.wikipedia.org/wiki/Meson)_ of strong nuclear force.
 
 ## Addition Zones
@@ -170,7 +168,7 @@ The path plan assume that a symmetric distribution of prime numbers with equal a
 Euler's identity is considered to be an exemplar of deep mathematical beauty as it shows a profound connection between the most fundamental numbers. Three (3) of the basic arithmetic operations occur exactly once each: ***addition***, ***multiplication***, and ***exponentiation*** _([Wikipedia](https://en.wikipedia.org/wiki/Euler%27s_identity))_.
 ```
 
-[![Euler's identity](https://user-images.githubusercontent.com/8466209/219584666-703f4584-db7c-4f2d-9714-f52067869ef3.png)](https://en.wikipedia.org/wiki/Euler%27s_identity)
+![A-schematic-illustration-of-how-quantum-gravity-emerges-in-an-information-based-theory-of](https://github.com/eq19/maps/assets/8466209/9ab1b0c8-ca84-49c5-8780-89c083c1b6cd)
 
 The finiteness position of Euler's identity by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_ so that all number would belongs together with [their own identitities](https://www.eq19.com/identition/). 
 
@@ -178,7 +176,7 @@ The finiteness position of Euler's identity by the said _MEC30_ opens up the pos
 {{ site.github.latest_release.body }}
 ```
 
-[![DE102011101032A9.pdf](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)](https://www.eq19.com/exponentiation/#parsering-structure)
+![QED vs QCD](https://github.com/eq19/maps/assets/8466209/5852976f-4e7e-45df-87a5-1fe5dfe6b63b)
 
 Nothing is going to be easly about the nature of prime numbers but they demonstrably congruent to something organized. Let's discuss starting with the _[addition zones](https://www.eq19.com/addition/)_.
 
