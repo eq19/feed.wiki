@@ -168,7 +168,7 @@ The path plan assume that a symmetric distribution of prime numbers with equal a
 Euler's identity is considered to be an exemplar of deep mathematical beauty as it shows a profound connection between the most fundamental numbers. Three (3) of the basic arithmetic operations occur exactly once each: ***addition***, ***multiplication***, and ***exponentiation*** _([Wikipedia](https://en.wikipedia.org/wiki/Euler%27s_identity))_.
 ```
 
-![A-schematic-illustration-of-how-quantum-gravity-emerges-in-an-information-based-theory-of](https://github.com/eq19/maps/assets/8466209/9ab1b0c8-ca84-49c5-8780-89c083c1b6cd)
+![QED vs QCD](https://github.com/eq19/maps/assets/8466209/5852976f-4e7e-45df-87a5-1fe5dfe6b63b)
 
 The finiteness position of Euler's identity by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_ so that all number would belongs together with [their own identitities](https://www.eq19.com/identition/). 
 
@@ -176,7 +176,7 @@ The finiteness position of Euler's identity by the said _MEC30_ opens up the pos
 {{ site.github.latest_release.body }}
 ```
 
-![QED vs QCD](https://github.com/eq19/maps/assets/8466209/5852976f-4e7e-45df-87a5-1fe5dfe6b63b)
+![A-schematic-illustration-of-how-quantum-gravity-emerges-in-an-information-based-theory-of](https://github.com/eq19/maps/assets/8466209/9ab1b0c8-ca84-49c5-8780-89c083c1b6cd)
 
 Nothing is going to be easly about the nature of prime numbers but they demonstrably congruent to something organized. Let's discuss starting with the _[addition zones](https://www.eq19.com/addition/)_.
 
