@@ -162,13 +162,9 @@ The Mathematical Elementary Cell 30 (***MEC30***) standard _[unites](https://www
 
 [![Right_left_helicity svg](https://github.com/eq19/maps/assets/8466209/6a9a0f44-a1ed-41e5-878f-62948c19d9de)](https://en.wikipedia.org/wiki/Left-right_model)
 
-The path plan assume that a symmetric distribution of prime numbers with equal axial lengths from a ***middle zero axis = 15*** is able to determine the distribution of primes in a given number space. This assumption finally bring us to the equation of ***[Euler's identity](https://en.wikipedia.org/wiki/Euler%27s_identity)***. 
+The value of the [vacuum energy](https://en.wikipedia.org/wiki/Vacuum_energy) (or more precisely, the [renormalization](https://en.wikipedia.org/wiki/Renormalization) scale used to calculate this energy) may also be treated as an additional free parameter.
 
-```note
-Euler's identity is considered to be an exemplar of deep mathematical beauty as it shows a profound connection between the most fundamental numbers. Three (3) of the basic arithmetic operations occur exactly once each: ***addition***, ***multiplication***, and ***exponentiation*** _([Wikipedia](https://en.wikipedia.org/wiki/Euler%27s_identity))_.
-```
-
-![QED vs QCD](https://github.com/eq19/maps/assets/8466209/5852976f-4e7e-45df-87a5-1fe5dfe6b63b)
+![Renormalization](https://github.com/eq19/maps/assets/8466209/d0b14d1d-6d11-42af-9309-7a98a7e1f07b)
 
 The finiteness position of Euler's identity by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_ so that all number would belongs together with [their own identitities](https://www.eq19.com/identition/). 
 
