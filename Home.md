@@ -160,11 +160,11 @@ _[Freeman Dyson](https://en.wikipedia.org/wiki/Freeman_Dyson#Quantum_physics_and
 The Mathematical Elementary Cell 30 (***MEC30***) standard _[unites](https://www.eq19.com/multiplication/12.html#entrypoint-of-momentum-spin-3)_ the mathematical and physical results of 1972 by _the mathematician Hugh Montgomery and the physicist Freeman Dyson_ and thus reproduces energy distribution in systems as a path plan ***more accurately than a measurement***. _([Google Patent DE102011101032A9](https://patents.google.com/patent/DE102011101032A9/en#similarDocuments))_
 ```
 
-[![Right_left_helicity svg](https://github.com/eq19/maps/assets/8466209/6a9a0f44-a1ed-41e5-878f-62948c19d9de)](https://en.wikipedia.org/wiki/Left-right_model)
+![Standard Spin](https://github.com/eq19/maps/assets/8466209/705213d6-00e3-4130-9b06-adfb8d06c110)
 
 The value of the [vacuum energy](https://en.wikipedia.org/wiki/Vacuum_energy) (or more precisely, the [renormalization](https://en.wikipedia.org/wiki/Renormalization) scale used to calculate this energy) may also be treated as an additional free parameter.
 
-![Renormalization](https://github.com/eq19/maps/assets/8466209/d0b14d1d-6d11-42af-9309-7a98a7e1f07b)
+[![Right_left_helicity svg](https://github.com/eq19/maps/assets/8466209/6a9a0f44-a1ed-41e5-878f-62948c19d9de)](https://en.wikipedia.org/wiki/Left-right_model)
 
 The finiteness position of Euler's identity by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_ so that all number would belongs together with [their own identitities](https://www.eq19.com/identition/). 
 
