@@ -162,9 +162,17 @@ The Mathematical Elementary Cell 30 (***MEC30***) standard _[unites](https://www
 
 ![Standard Spin](https://github.com/eq19/maps/assets/8466209/705213d6-00e3-4130-9b06-adfb8d06c110)
 
-The value of the [vacuum energy](https://en.wikipedia.org/wiki/Vacuum_energy) (or more precisely, the [renormalization](https://en.wikipedia.org/wiki/Renormalization) scale used to calculate this energy) may also be treated as an additional free parameter.
+There is only one nature in THIS universe, that is, quantum and gravity must be unified in Nature regardless of whether human is able to figure it out or not.
 
-[![Right_left_helicity svg](https://github.com/eq19/maps/assets/8466209/6a9a0f44-a1ed-41e5-878f-62948c19d9de)](https://en.wikipedia.org/wiki/Left-right_model)
+![image](https://github.com/eq19/maps/assets/8466209/d08043d0-91fc-4931-9fc1-af5ba231e5c4)
+
+GUT predicts that the other forces become identical under conditions so extreme that they cannot be tested in the laboratory, although there may be lingering evidence of them in the evolution of the universe.
+
+```note
+How can the Universe be so uniform? Now, the time for light to cross a significant part of the Universe is billions of years. We call this time the light communication time, and it is the shortest time required for any changes to be felt between two parts of the Universe. (From J. Schombert)
+```
+
+![horizon_problem](https://github.com/eq19/maps/assets/8466209/94e118cb-9a89-49d6-b3ac-f5394fa761d7)
 
 The finiteness position of Euler's identity by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_ so that all number would belongs together with [their own identitities](https://www.eq19.com/identition/). 
 
