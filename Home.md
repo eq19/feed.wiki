@@ -8,11 +8,9 @@
 
 [![default](https://user-images.githubusercontent.com/8466209/200228711-996e52bf-887c-445d-ad4b-46da2eabc30e.png)](https://gist.github.com/eq19/0ce5848f7ad62dc46dedfaa430069857#the-implementation)
 
-The subclasses of partitions systemically develops characters similar to the distribution of prime numbers. 
+The subclasses of partitions systemically develops characters similar to the distribution of prime Numbers  represents the number of possible partitions of a non-negative integer n.
 
 [![Rank of a partition](https://user-images.githubusercontent.com/8466209/227838045-3ddd5238-7beb-4023-affa-c61a054afd2b.png)](https://en.wikipedia.org/wiki/Rank_of_a_partition)
-
-tps://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#partition-function) represents the number of possible partitions of a non-negative integer n.
 
 ***f(8 twins) = 60 - 23 = 37 inner partitions***
 
