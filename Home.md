@@ -1,5 +1,7 @@
 ## Subclasses of Partitions
 
+The subclasses of partitions systemically develops characters similar to the distribution of prime numbers.
+
 ```tip
 {{ site.github.latest_release.body }}
 ```
@@ -168,7 +170,7 @@ This behaviour in a fundamental causal relation to the primes when the products 
 
 ## Composite behaviour
 
-The subclasses of partitions systemically develops characters similar to the distribution of prime numbers. It would mean that there should be some undiscovered things hidden within the residual of the decimal values. 
+It would mean that there should be some undiscovered things hidden within the residual of the decimal values. 
 
 [![integer partition](https://github.com/eq19/maps/assets/8466209/814079f5-a06f-436f-9dc3-a41dbc0c120b)](https://blogs.iiit.ac.in/sumit-jha/)
 
