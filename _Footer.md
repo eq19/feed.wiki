@@ -24,7 +24,7 @@ Scheme 13:9
            {43}
 ```
 
-![The-Standard-Model-of-particle-physics-with-Higgs-boson-at-the-center-includes-fractional ppm](https://github.com/user-attachments/assets/a95715fd-a8b7-44be-967d-1133e2151ce9)
+![image](https://github.com/user-attachments/assets/540101e5-7557-4b95-bd48-929fba5f114b)
 
 ```py
 The True Prime Pairs:
