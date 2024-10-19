@@ -1,4 +1,6 @@
-{% include list.liquid all=true %}
+```tip
+{{ site.github.latest_release.body }}
+```
 
 ![image](https://github.com/eq19/maps/assets/8466209/a4e57e16-8334-4270-bce7-9739e30df21a)
 
