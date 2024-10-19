@@ -1,3 +1,5 @@
+## Subclasses of Partitions
+
 ```tip
 {{ site.github.latest_release.body }}
 ```
@@ -45,8 +47,6 @@ p r i m e s
 ***7 + 13 + 19 + 25 = 64 = 8 × 8 = 8²***
 
 ![](https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg)
-
-## Subclasses of Partitions
 
 ```note
 Let weighted points be given in the plane . For each point a radius is given which is the expected ideal distance from this point to a new facility. We want to find the location of a new facility such that the sum of the weighted errors between the existing points and this new facility is minimized. This is in fact a nonconvex optimization problem. We show that the optimal solution lies in an extended rectangular hull of the existing points. Based on this finding then an efficient big square small square (BSSS) procedure is proposed.
