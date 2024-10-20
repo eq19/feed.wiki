@@ -1,10 +1,12 @@
-## Subclasses of Partitions
+## Pairwise Scenario
 
 The subclasses of partitions systemically develops characters similar to the distribution of prime numbers.
 
 ```tip
 {{ site.github.latest_release.body }}
 ```
+
+## Subclasses of Partitions
 
 ![image](https://github.com/eq19/maps/assets/8466209/a4e57e16-8334-4270-bce7-9739e30df21a)
 
